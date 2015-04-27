@@ -3,6 +3,16 @@
 ### Issue Types
 * Action
 * Action Sub-task
+* Architecture
+* Architecture Sub-task
+* Deliverable
+* Deliverable Sub-task
+* Inline Other Status
+* Inline Other Status Sub-task
+* Meeting
+* Meeting Sub-task
+* Sprint
+* Sprint Sub-task
 
 ### Create Issue
 
