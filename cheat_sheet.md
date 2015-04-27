@@ -1,7 +1,7 @@
 ## MPCV Tracking JIRA Cheat Sheet
 
 ### Keyboard Shortcuts
-You can get the following shortcut list by selecting Keyboard Shortcuts from upper right drop-down menu ![](https://github.com/hchen99/mpcv/blob/master/images/mpcv_online_help.jpg)
+You can get the following shortcut list by selecting Keyboard Shortcuts from upper right drop-down menu:![](https://github.com/hchen99/mpcv/blob/master/images/mpcv_online_help.jpg)
 
 ![](https://github.com/hchen99/mpcv/blob/master/images/mpcv_keyboard_shortcuts.jpg)
 
