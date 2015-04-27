@@ -2,6 +2,7 @@
 
 ### Keyboard Shortcuts
 
+![](https://github.com/hchen99/mpcv/blob/master/images/mpcv_keyboard_shortcuts.jpg)
 
 ### Issue Types
 * `Action`
