@@ -1,5 +1,8 @@
 ## MPCV Tracking JIRA Cheat Sheet
 
+### Keyboard Shortcuts
+
+
 ### Issue Types
 * `Action`
 * `Action Sub-task`
@@ -18,7 +21,7 @@
 * As a MPCV project tracking tool Jira user, in general, you are only allowed to create new issues for `Meeting` and `Meeting Sub-task` issue types as most issues for other issue types are pre-populated. 
 
 ### Edit Issue
-* 
+
 ### Search Issue
 
 ### Locate Pre-built Filters
@@ -30,6 +33,6 @@
 ### Summary
 
 ### Executive Summary
-* Document the Executive Summary and your assessment including the reasoning/rationale for your Stoplight Rating (for `Architecture`/`Architecture Sub-task`, meaning . This should include facts as well as professionally worded opinions.
+* Document the Executive Summary and your assessment including the reasoning/rationale for your Stoplight Rating (for `Architecture`/`Architecture Sub-task`, meaning `SAGE Risk` and `FSW Due Date Risk`). This should include facts as well as professionally worded opinions.
 
 
