@@ -6,7 +6,6 @@ This screen provides a general overview of your project, with a variety of easil
 
 From the project browser screen, you can browse the following:
 
-* Project:
-    * Summary — Shows recent activity in your project, unreleased versions and a chart showing issue activity. Reports are also located here.
-    * Issues — Shows a summary of all issues in a project grouped by Status. Also shows summaries of all unresolved issues, grouped by Assignee, Priority, Version and Component.
-    * Reports – Shows reports on statistics for particular people, projects, versions, or other fields within issues.
+* Summary — Shows recent activity in your project, a chart showing issue activity. 
+* Issues — Shows a summary of all issues in a project grouped by Status. Also shows summaries of all unresolved issues, grouped by Assignee, Component, and Issue Type.
+* Reports – Shows reports on statistics for particular people, projects, versions, or other fields within issues.
