@@ -1,14 +1,6 @@
-## MPCV Tracking JIRA Help
+#### MPCV Tracking Tool Cheat Sheet
 
-* MPCV Cheat Sheet
-
-
-### Keyboard Shortcuts
-You can get the following shortcut list by selecting Keyboard Shortcuts from upper right drop-down menu or entering `?` at any screen as listed in the shortcut list :![](https://github.com/hchen99/mpcv/blob/master/images/mpcv_online_help.jpg)
-
-![](https://github.com/hchen99/mpcv/blob/master/images/mpcv_keyboard_shortcuts.jpg)
-
-### Issue Types
+##### Issue Types
 * `Action`
 * `Action Sub-task`
 * `Architecture`
@@ -22,14 +14,14 @@ You can get the following shortcut list by selecting Keyboard Shortcuts from upp
 * `Sprint`
 * `Sprint Sub-task`
 
-### Create Issue
+##### Create Issue
 * As a MPCV project tracking tool Jira user, in general, you are only allowed to create new issues for `Meeting` and `Meeting Sub-task` issue types as most issues for other issue types are pre-populated. 
 
-### Edit Issue
+##### Edit Issue
 
-### Search Issue
+##### Search Issue
 
-### Locate Pre-built Filters
+##### Locate Pre-built Filters
 
 ### Create Personal Filters
 
