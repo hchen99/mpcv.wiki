@@ -23,13 +23,14 @@
 
 ##### Locate Pre-built Filters
 
-### Create Personal Filters
+##### Create Personal Filters
 
-### Issue Workflow
+##### Issue Workflow
 
-### Summary
+##### Summary
+* This is a required field for the system and serves as a short title of an issue as well. For Sprint issue, it is pre-generated as `Team Name` `Release`.`Sprint Number`.
 
-### Executive Summary
+##### Executive Summary
 * Document the Executive Summary and your assessment including the reasoning/rationale for your Stoplight Rating (for `Architecture`/`Architecture Sub-task`, meaning `SAGE Risk` and `FSW Due Date Risk`). This should include facts as well as professionally worded opinions.
 
 
