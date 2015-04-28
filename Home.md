@@ -3,4 +3,4 @@
 * [MPCV Cheat Sheet]( https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet)
 * [JIRA Keyboard Shortcuts](https://github.com/hchen99/mpcv/wiki/JIRA-6.3-Keyboard-Shortcuts)
 * [Browsing a Project](https://github.com/hchen99/mpcv/wiki/Browsing-a-Project)
-* Reports
+* [Reports](https://github.com/hchen99/mpcv/wiki/Reports)
