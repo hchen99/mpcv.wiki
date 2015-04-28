@@ -22,4 +22,5 @@ Operation | Keyboard Shortcut | Descirption
 Go to Dashboard | **g** then **d** | Directs you to the Dashboard screen.
 Browse to a Project | **g** then **p** | Directs you to your current project browser screen.
 Find Issues | **g** then **i** | Opens the Issue Navigator, where you can search for issues using either the Simple Search or Advanced Search features.
+Quick Search | **\** | Directs your cursor to the Quick Search text field in the top right-hand corner.
 
