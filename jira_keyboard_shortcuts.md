@@ -1,3 +1,5 @@
+### Using JIRA 6.3 Keyboard Shortcuts
+
 Keyboard shortcuts provide a quick and easy way of navigating though JIRA and performing fundamental actions on issues without having to take your fingers off the keyboard.
 
 The keyboard shortcuts dialog box shows an overview of JIRA actions that are available as keyboard shortcuts and the combination of keystrokes required to perform them.
