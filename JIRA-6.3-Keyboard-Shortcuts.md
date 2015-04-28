@@ -20,7 +20,7 @@ The following shortcuts dialog box is captured with `JIRA 6.3.15`:
 Operation | Keyboard Shortcut | Description
 --- | --- | ---
 Go to Dashboard | **g** then **d** | Directs you to the Dashboard screen.
-Browse to a Project | **g** then **p** | Directs you to your current project browser screen.
+Browse to a Project | **g** then **p** | Directs you to your current [proejct browser screen](https://github.com/hchen99/mpcv/wiki/Browsing-a-Project).
 Find Issues | **g** then **i** | Opens the Issue Navigator, where you can search for issues using either the Simple Search or Advanced Search features.
 Quick Search | **\** | Directs your cursor to the Quick Search text field in the top right-hand corner.
 Open shortcut help | ? | Opens the keyboard shortcuts dialog box shown as above. To close this dialog box, press the 'Esc' key or click 'Close' in the lower-right of the box.
