@@ -5,9 +5,20 @@ Keyboard shortcuts provide a quick and easy way of navigating though JIRA and pe
 The keyboard shortcuts dialog box shows an overview of JIRA actions that are available as keyboard shortcuts and the combination of keystrokes required to perform them.
 
 #### Accessing the Keyboard Shortcuts Dialog Box
-**To open the keyboard shortcuts dialog box:**
+##### To open the keyboard shortcuts dialog box:
 * Choose > Keyboard Shortcuts.
 * You can also open this dialog by pressing `?` (**Shift + /**) on your keyboard. Note, your cursor must not be focused in a JIRA text field for `?` to work.
 
-The following shortcuts dialog box is captured with `JIRA 6.3.15`.
+The following shortcuts dialog box is captured with `JIRA 6.3.15`:
+![](https://github.com/hchen99/mpcv/blob/master/images/mpcv_keyboard_shortcuts.jpg)
+
+#### Using Common Keyboard Shortcuts 
+
+##### Global Shortcuts
+* These shortcuts are available from any JIRA screen.
+
+Operation | Keyboard Shortcut | Descirption
+--- | --- | ---
+Go to Dashboard | **g** then **d** | Directs you to the Dashboard screen.
+Browse to a Project| **g** then **p** | Directs you to your current project browser screen.
 
