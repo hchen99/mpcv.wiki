@@ -18,6 +18,13 @@
 * As a MPCV project tracking tool Jira user, in general, you are only allowed to create new issues for `Meeting` and `Meeting Sub-task` issue types as most issues for other issue types are pre-populated. 
 
 ##### Edit Issue
+* Locate the issue you want to edit.
+    * Click the `Edit` button (at the top-left of the 'view issue' page) to open the Edit Issue dialog box.
+    * or `Keyboard shortcut: e`
+        * Even though you always can click the pencil icon to edit any editable field shown on the 'view issue' page inline, the Edit Issue dialog box shows all fields associated with the selected issue type. On 'view issue' page, only fields that have values are displayed. 
+* Modify your issue's details in the appropriate fields of the Edit Issue dialog box.
+* Click the `Update` button to save your changes.
+
 
 ##### Search Issue
 
@@ -32,5 +39,4 @@
 
 ##### Executive Summary
 * Document the Executive Summary and your assessment including the reasoning/rationale for your Stoplight Rating (for `Architecture`/`Architecture Sub-task`, meaning `SAGE Risk` and `FSW Due Date Risk`). This should include facts as well as professionally worded opinions.
-
 
