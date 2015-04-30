@@ -1,7 +1,10 @@
-[[Issue Types]]
-#### MPCV Tracking Tool Cheat Sheet
+## MPCV Cheat Sheet
 
-##### Issue Types
+[[Issue Types|Issue Types]]
+
+
+
+#### Issue Types
 * `Action`
 * `Action Sub-task`
 * `Architecture`
