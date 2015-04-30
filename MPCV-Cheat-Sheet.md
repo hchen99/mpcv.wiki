@@ -50,6 +50,7 @@ The first step in searching for issues is to define the criteria for your new se
 * Quick Search
     * The `Quick Search` box is located at the top right of your screen. If you type in the key of an issue, you will jump straight to that issue. For example, if you type in 'MPCV-727' (or 'mpcv-727'), and press the Enter you will be redirected to the JIRA issue 'MPCV-727'. 
     * Quick search also enables you to perform 'smart' searches with minimal typing. Examples:
+Search Text|Description
 
 For instance, if you type in 'mpcv architecture', all Architecture issues in MPCV project will be displayed. 
         * Tips: 
