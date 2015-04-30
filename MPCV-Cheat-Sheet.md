@@ -44,9 +44,20 @@ As a MPCV project tracking tool Jira user, in general, you are only allowed to c
 ***
 
 #### Search Issue
+You can search for issues using a range of search criteria. The search can be saved as a filter in JIRA, allowing you to recall the same search and run it again or even share it with other users.
+
+The first step in searching for issues is to define the criteria for your new search. You can define your search criteria in three different ways: 
+* Quick Search
+    * The `Quick Search` box is located at the top right of your screen. If you type in the key of an issue, you will jump straight to that issue. For example, if you type in 'MPCV-727' (or 'mpcv-727'), and press the Enter you will be redirected to the JIRA issue 'MPCV-727'. 
+    * Quick search also enables you to perform 'smart' searches with minimal typing. Examples:
+
+For instance, if you type in 'mpcv architecture', all Architecture issues in MPCV project will be displayed. 
+        * Tips: 
+* Basic Search
+* Advanced Search
 
 * Use Filters
-    * Choose `Issues` -> `Seach for issues`. 
+    * Choose `Issues` -> `Search for issues`. 
         * System filters – _My Open Issues_, _Reported by Me_, _Recently Viewed_, _All Issues_ – and your favorite filters are shown on the left of the issue navigator.
     * Run a filter by clicking it. Your search results are displayed on the same page.
 
@@ -59,7 +70,6 @@ As a MPCV project tracking tool Jira user, in general, you are only allowed to c
             * Choose Issues > Manage Filters.
             * Locate the filter you wish to add as a favorite. If you created the filter, it is listed under the My tab, otherwise use the Search tab to find it.
             * Click the star icon next to the filter name to add it to your favorites.
-
         * To add the filter that you are currently viewing as a favorite:
             * Click the star icon next to the filter name on the top of the page.
     * **My** - shows all filters that you own.
@@ -67,13 +77,14 @@ As a MPCV project tracking tool Jira user, in general, you are only allowed to c
     * **Search** - allows you to search all filters that you can see. It is selected by default after `Manage Filters `is selected. 
 * Click the `Search` tab. The issue filter Search will display. 
     * Tip: You can navigate to this screen via the `Find filters` link on the issue navigator located on the left top.
-* Leave both `Search` and `Owner` blank, and choose `Project` from `Share With` and `MPCV Project Management` from the project list and `All` from the role list, you will see all shared filters shared within the selected jira project. Alternatively, enter your search criteria and click `Search` to run the search if you know which filter to look for.
+* Leave both `Search` and `Owner` blank, and choose `Project` from `Share With` and `MPCV Project Management` from the project list and `All` from the role list, you will see all shared filters shared within the selected Jira project. Alternatively, enter your search criteria and click `Search` to run the search if you know which filter to look for.
 * Your search results are displayed on the same page. Click the name of any issue filter to run it. You can also sort the search results by clicking the column headers.
 
 ***
 
 #### Create Personal Filters
 A JIRA filter is a saved set of search criteria, similar to a bookmark. Some filters are predefined in JIRA – such as _My Open Issues_, _Reported by Me_, _Recently Viewed_, _All Issues_ – these are known as system filters. A filter may also be a set of search criteria defined and saved by a user.
+
 * Update the search criteria of one of your existing filters:
     * Choose Issues > Manage Filters.
     * Click the **My** tab. This tab displays the filters that you've created.
