@@ -24,7 +24,7 @@
     * or `Keyboard shortcut: e`
         * Even though you always can click the pencil icon to edit any editable field shown on the 'view issue' page inline, the `Edit Issue` dialog box shows all fields associated with the selected issue type. On 'view issue' page, only fields that have values are displayed. Also 'view issue' page displays a lot of other information regarding this particular issue, it is divided into several areas with `Details`, `Description`, `Sub-Tasks` (if available), `Activity` on the left and and `People` and `Date` on the right. You could get overwhelmed by the rich information on the screen and wonder where some specific fields are. Bringing up `Edit Issue` could give you a big relief :-)
 * Modify your issue's details in the appropriate fields of the `Edit Issue` dialog box.
-* Click the `Update` button to save your changes.
+* Click the `Update` button to save your changes or `Cancel` to ignore the change.
 
 #### Search Issue
 
