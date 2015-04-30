@@ -28,7 +28,7 @@ As a MPCV project tracking tool Jira user, in general, you are only allowed to c
         * Click `Custom` and select the fields you want to show or hide by selecting or clearing the relevant check boxes, respectively, or click `All` to show all fields.
             * When you next create an issue, JIRA remembers your last choice of selected fields.
             * Optional: To create a series of similar issues – with the same Project and Issue Type – check the `Create another` at the bottom of the dialog.
-* Click `Create` to save or `Cancel` to ignore.
+* Click `Create` to save or `Cancel` to discard.
 
 ***
 
@@ -39,7 +39,7 @@ As a MPCV project tracking tool Jira user, in general, you are only allowed to c
         * Tip: `Keyboard shortcut: ,` then enter or select the desired field name to edit a particular field. 
         
 * Modify your issue's details in the appropriate fields of the `Edit Issue` dialog box.
-* Click the `Update` button to save your changes or `Cancel` to ignore the change.
+* Click the `Update` button to save your changes or `Cancel` to discard the change.
 
 ***
 
@@ -49,7 +49,7 @@ You can search for issues using a range of search criteria. The search can be sa
 The first step in searching for issues is to define the criteria for your new search. You can define your search criteria in three different ways: 
 * Quick Search
     * The `Quick Search` box is located at the top right of your screen. If you type in the key of an issue, you will jump straight to that issue. For example, if you type in 'MPCV-727' (or 'mpcv-727'), and press the Enter you will be redirected to the JIRA issue 'MPCV-727'. 
-    * Quick search also enables you to perform 'smart' searches with minimal typing. Examples:
+    * Quick search also enables you to perform 'smart' searches with minimal typing. The more you use this, the more tricks you'll find. Examples:
 
     Search Text | Description
     --- | --- 
@@ -66,6 +66,17 @@ The first step in searching for issues is to define the criteria for your new se
         * Description
         * Comments
 * Basic Search
+    * Choose `Issues` > `Search for Issues`. The issue navigator is displayed.
+        * If there are existing search criteria, click the New filter button to reset the search criteria.
+        * If the Basic link is showing (in other words, you are in the Advanced searching mode), click `Basic` to switch search modes. This is what you should see:
+<basic search img>
+
+    * Enter the criteria for the search. You can search against specific fields and/or search for specific text, as described below:
+        * Searching against specified fields — To search against specified fields, you need to select the fields then specify the fields values that you want to find.
+            * Select fields as criteria — The Project, Issue Type, Status and Assignee fields are always available as criteria. If you want to search using additional fields as criteria, click More and tick the desired fields.
+            * Specify the value for each field — Click the field criterion and tick/enter the desired value in the drop-down. If the desired value is not shown in the list, start typing the name of value the to filter the list.
+        * Searching against specified text — Enter the desired text in the `Contains text` text box and press Enter. The _Summary_, _Description_, _Comments_, and all text-based custom fields will be searched. You can use modifiers in your search text, such as wildcards and logical operators, see Performing Text Searches.
+    
 * Advanced Search
 
 * Use Filters
