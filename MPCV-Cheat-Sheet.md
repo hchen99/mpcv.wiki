@@ -1,7 +1,7 @@
-## MPCV Cheat Sheet
+### MPCV Cheat Sheet
 
 
-##### Issue Types
+#### Issue Types
 * `Action`
 * `Action Sub-task`
 * `Architecture`
@@ -15,10 +15,10 @@
 * `Sprint`
 * `Sprint Sub-task`
 
-##### Create Issue
+#### Create Issue
 * As a MPCV project tracking tool Jira user, in general, you are only allowed to create new issues for `Meeting` and `Meeting Sub-task` issue types as most issues for other issue types are pre-populated. 
 
-##### Edit Issue
+#### Edit Issue
 * Locate the issue you want to edit.
     * Click the `Edit` button (at the top-left of the 'view issue' page) to open the Edit Issue dialog box.
     * or `Keyboard shortcut: e`
@@ -26,9 +26,9 @@
 * Modify your issue's details in the appropriate fields of the Edit Issue dialog box.
 * Click the `Update` button to save your changes.
 
-##### Search Issue
+#### Search Issue
 
-##### Locate Pre-built Filters
+#### Locate Pre-built Filters
 * Choose `Issues `-> `Manage Filters`.
 * Click the `Search` tab. The issue filter Search will display. 
     * Tip: You can navigate to this screen via the Find filters link on the issue navigator.
@@ -36,10 +36,10 @@
 * Your search results are displayed on the same page. Click the name of any issue filter to run it. You can also sort the search results by clicking the column headers.
 
 
-##### Create Personal Filters
+#### Create Personal Filters
 
-##### Issue Workflow
+#### Issue Workflow
 
-##### Summary vs. Executive Summary
+#### Summary vs. Executive Summary
 * This is a required field for the system and serves as a short title of an issue as well. For Sprint issue, it is pre-generated as `[Team Name] [Release].[Sprint Number]`.
 * In this field, you are advised to document the `Executive Summary` and your assessment including the reasoning/rationale for your `Stoplight Rating` (for `Architecture`/`Architecture Sub-task`, meaning `SAGE Risk` and `FSW Due Date Risk`). This should include facts as well as professionally worded opinions.
