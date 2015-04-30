@@ -44,9 +44,7 @@ As a MPCV project tracking tool Jira user, in general, you are only allowed to c
 ***
 
 #### Search Issue
-You can search for issues using a range of search criteria. The search can be saved as a filter in JIRA, allowing you to recall the same search and run it again or even share it with other users.
-
-The first step in searching for issues is to define the criteria for your new search. You can define your search criteria in three different ways: 
+You can define your search criteria in three different ways: 
 * Quick Search
     * The `Quick Search` box is located at the top right of your screen. If you type in the key of an issue, you will jump straight to that issue. For example, if you type in 'MPCV-727' (or 'mpcv-727'), and press the Enter you will be redirected to the JIRA issue 'MPCV-727'. 
     * Quick search also enables you to perform 'smart' searches with minimal typing. The more you use this, the more tricks you'll find. Examples:
@@ -73,11 +71,15 @@ The first step in searching for issues is to define the criteria for your new se
 
     * Enter the criteria for the search. You can search against specific fields and/or search for specific text, as described below:
         * Searching against specified fields — To search against specified fields, you need to select the fields then specify the fields values that you want to find.
-            * Select fields as criteria — The Project, Issue Type, Status and Assignee fields are always available as criteria. If you want to search using additional fields as criteria, click More and tick the desired fields.
+            * Select fields as criteria — `The Project`, `Issue Type`, `Status` and `Assignee` fields are always available as criteria. If you want to search using additional fields as criteria, click `More` and tick the desired fields.
             * Specify the value for each field — Click the field criterion and tick/enter the desired value in the drop-down. If the desired value is not shown in the list, start typing the name of value the to filter the list.
-        * Searching against specified text — Enter the desired text in the `Contains text` text box and press Enter. The _Summary_, _Description_, _Comments_, and all text-based custom fields will be searched. You can use modifiers in your search text, such as wildcards and logical operators, see Performing Text Searches.
+        * Searching against specified text — Enter the desired text in the `Contains text` text box and press Enter. The _Summary_, _Description_, _Comments_, and all text-based custom fields will be searched. You can use modifiers in your search text, such as wildcards and logical operators. 
+            * JIRA uses Apache Lucene for text indexing, which provides a rich query language. Please see 
+[ Apache Lucene - Query Parser Syntax](http://lucene.apache.org/core/3_3_0/queryparsersyntax.html) for more details.
     
 * Advanced Search
+
+The search can be saved as a filter in JIRA, allowing you to recall the same search and run it again or even share it with other users. 
 
 * Use Filters
     * Choose `Issues` -> `Search for issues`. 
