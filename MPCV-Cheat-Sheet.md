@@ -67,6 +67,13 @@ As a MPCV project tracking tool Jira user, in general, you are only allowed to c
 
 #### Create Personal Filters
 A JIRA filter is a saved set of search criteria, similar to a bookmark. Some filters are predefined in JIRA – such as _My Open Issues_, _Reported by Me_, _Recently Viewed_, _All Issues_ – these are known as system filters. A filter may also be a set of search criteria defined and saved by a user.
+* Update the search criteria of one of your existing filters:
+    * Choose Issues > Manage Filters.
+    * Click the **My** tab. This tab displays the filters that you've created.
+    * Click the name of the filter to run it and display the search results.
+    * Update the search criteria as desired and rerun the query to ensure the update is valid. You will see the word _Edited_ displayed next to your filter name.
+    * Click `Save` to overwrite the current filter with the updated search criteria. If you want discard your changes instead, click the arrow next to the save button and select `Discard changes`.
+
 * Clone a Filter
     * Choose `Issues` > `Manage Filters`.
     * Locate the filter you wish to clone, and click the name of the issue filter to run it and display the search results.
