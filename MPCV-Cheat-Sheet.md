@@ -15,33 +15,68 @@
 * `Sprint`
 * `Sprint Sub-task`
 
+***
+
 #### Create Issue
-* As a MPCV project tracking tool Jira user, in general, you are only allowed to create new issues for `Meeting` and `Meeting Sub-task` issue types as most issues for other issue types are pre-populated. 
+As a MPCV project tracking tool Jira user, in general, you are only allowed to create new issues for `Meeting` and `Meeting Sub-task` issue types as most issues for other issue types are pre-populated.
+ 
+* Click `Create` button at the top of the screen or `Keyboard shortcut: c` to open the `Create Issue` dialog box.
+* Select the relevant Project and Issue Type on the `Create Issue` dialog box.
+* Complete the desired fields — required ones which are marked by an asterisk.
+    * If you want to access fields that are not shown on this dialog box or you want to hide existing fields:
+        * Click the `Configure Fields` button at the top right of the screen.
+        * Click `Custom` and select the fields you want to show or hide by selecting or clearing the relevant check boxes, respectively, or click `All` to show all fields.
+            * When you next create an issue, JIRA remembers your last choice of selected fields.
+            * Optional: To create a series of similar issues – with the same Project and Issue Type – check the `Create another` at the bottom of the dialog.
+* Click `Create` to save or `Cancel` to ignore.
+
+***
 
 #### Edit Issue
 * Locate the issue you want to edit.
-    * Click the `Edit` button (at the top-left of the 'view issue' page) to open the `Edit Issue` dialog box.
-    * or `Keyboard shortcut: e`
-        * Even though you always can click the pencil icon to edit any editable field shown on the 'view issue' page inline, the `Edit Issue` dialog box shows all fields associated with the selected issue type. On 'view issue' page, only fields that have values are displayed. Also 'view issue' page displays a lot of other information regarding this particular issue, it is divided into several areas with `Details`, `Description`, `Sub-Tasks` (if available), `Activity` on the left and and `People` and `Date` on the right. You could get overwhelmed by the rich information on the screen and wonder where some specific fields are. Bringing up `Edit Issue` could give you a big relief :-)
+    * Click the `Edit` button (at the top-left of the 'view issue' page) or `Keyboard shortcut: e` to open the `Edit Issue` dialog box.
+        * Even though you always can click the pencil icon to edit any editable field shown on the 'view issue' page inline, the `Edit Issue` dialog box shows all fields associated with the selected issue type. On 'view issue' page, only fields that have values are displayed. Also 'view issue' page displays a lot of other information regarding this particular issue, it is divided into several areas with `Details`, `Description`, `Sub-Tasks` (if available), `Activity` on the left and and `People` and `Date` on the right. You could get overwhelmed by the rich information on the screen and wonder where some specific fields are. If this is the case, bringing up `Edit Issue` could give you a big relief :-)
+        * Tip: `Keyboard shortcut: ,` then enter or select the desired field name to edit a particular field. 
+        
 * Modify your issue's details in the appropriate fields of the `Edit Issue` dialog box.
 * Click the `Update` button to save your changes or `Cancel` to ignore the change.
 
+***
+
 #### Search Issue
 
-#### Locate Pre-built Filters
-* Choose `Issues `-> `Manage Filters`.
+* Use Filters
+    * Choose `Issues` -> `Seach for issues`. 
+        * System filters – _My Open Issues_, _Reported by Me_, _Recently Viewed_, _All Issues_ – and your favorite filters are shown on the left of the issue navigator.
+    * Run a filter by clicking it. Your search results are displayed on the same page.
+
+***
+
+#### Locate Shared Filters
+* Choose `Issues `-> `Manage Filters`. There are 4 tabs on the left:
+    * **Favorite** - shows you all your favorite filters.
+    * **My** - shows all filters that you own.
+    * **Popular** - shows you the most popular filters.
+    * **Search** - allows you to search all filters that you can see. It is selected by default after `Manage Filters `is selected. 
 * Click the `Search` tab. The issue filter Search will display. 
-    * Tip: You can navigate to this screen via the Find filters link on the issue navigator.
-* Leave both `Search` and `Owner` blank, and choose MPCV from the `Share With` drop down list, you will see all pre-built filters shared within this MPCV Jira project. Enter your search criteria and click Search to run the search if you know which filter to look for.
+    * Tip: You can navigate to this screen via the `Find filters` link on the issue navigator located on the left top.
+* Leave both `Search` and `Owner` blank, and choose `Project` from `Share With` and `MPCV Project Management` from the project list and `All` from the role list, you will see all shared filters shared within the selected jira project. Alternatively, enter your search criteria and click `Search` to run the search if you know which filter to look for.
 * Your search results are displayed on the same page. Click the name of any issue filter to run it. You can also sort the search results by clicking the column headers.
 
+***
 
 #### Create Personal Filters
+A JIRA filter is a saved set of search criteria, similar to a bookmark. Some filters are predefined in JIRA – such as _My Open Issues_, _Reported by Me_, _Recently Viewed_, _All Issues_ – these are known as system filters. A filter may also be a set of search criteria defined and saved by a user.
+* Clone a Filter
+    * Choose `Issues` > `Manage Filters`.
+    * Locate the filter you wish to clone, and click the name of the issue filter to run it and display the search results.
+    * Update the search criteria as desired. Click the arrow next to the `Save` button, and select `Save` > `Save as` to create a new filter from the existing filter or to discard your changes instead, click `Save` > `Discard changes`.
 
-#### Issue Workflow
+
+***
 
 #### Summary vs. Executive Summary
-* `Summary` -- is a required field for the system and serves as a short title of an issue as well. For Sprint issue, it is pre-generated as `[Team Name] [Release].[Sprint Number]`.
+* `Summary` -- is a required field for the system. In general, it is a short description of what this issue is about. For Meeting issue, it is required to enter the name of the meeting and the date. For Sprint issue, it is pre-generated as `[Team Name] [Release].[Sprint Number]`.
 * `Executive Summary` -- you are advised to document the `Executive Summary` and your assessment including the reasoning/rationale for your `Stoplight Rating` (for `Architecture`/`Architecture Sub-task`, meaning `SAGE Risk` and `FSW Due Date Risk`). This should include facts as well as professionally worded opinions.
 
 #### Comment
