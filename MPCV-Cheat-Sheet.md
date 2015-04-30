@@ -1,6 +1,7 @@
 ## MPCV Cheat Sheet
 
-[[Issue Types|Issue Types]]
+[[####Issue Types|Issue Types]]
+
 
 
 
