@@ -1,3 +1,4 @@
+[[Issue Types]]
 #### MPCV Tracking Tool Cheat Sheet
 
 ##### Issue Types
