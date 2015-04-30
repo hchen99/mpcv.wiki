@@ -44,7 +44,9 @@ As a MPCV project tracking tool Jira user, in general, you are only allowed to c
 ***
 
 #### Search Issue
-You can define your search criteria in three different ways: 
+
+There are many ways you can search for issues. 
+* Defining search criteria:
 * Quick Search
     * The `Quick Search` box is located at the top right of your screen. If you type in the key of an issue, you will jump straight to that issue. For example, if you type in 'MPCV-727' (or 'mpcv-727'), and press the Enter you will be redirected to the JIRA issue 'MPCV-727'. 
     * Quick search also enables you to perform 'smart' searches with minimal typing. The more you use this, the more tricks you'll find. Examples:
