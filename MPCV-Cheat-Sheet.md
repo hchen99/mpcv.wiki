@@ -56,13 +56,12 @@ As a MPCV project tracking tool Jira user, in general, you are only allowed to c
 * Choose `Issues `-> `Manage Filters`. There are 4 tabs on the left:
     * **Favorite** - shows you all your favorite filters.
         * To add a filter as a favorite using the Manage Filters page:
-Choose Issues > Manage Filters.
-    Locate the filter you wish to add as a favorite. If you created the filter, it is listed under the My tab, otherwise use the Search tab to find it.
-    Click the star icon next to the filter name to add it to your favorites.
+            * Choose Issues > Manage Filters.
+            * Locate the filter you wish to add as a favorite. If you created the filter, it is listed under the My tab, otherwise use the Search tab to find it.
+            * Click the star icon next to the filter name to add it to your favorites.
 
-To add the filter that you are currently viewing as a favorite:
-
-    Click the star icon next to the filter name.
+        * To add the filter that you are currently viewing as a favorite:
+            * Click the star icon next to the filter name on the top of the page.
     * **My** - shows all filters that you own.
     * **Popular** - shows you the most popular filters.
     * **Search** - allows you to search all filters that you can see. It is selected by default after `Manage Filters `is selected. 
