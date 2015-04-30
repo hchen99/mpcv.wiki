@@ -30,7 +30,7 @@
 ##### Locate Pre-built Filters
 * Choose `Issues `-> `Manage Filters`.
 * Click the `Search` tab. The issue filter Search will display. 
-    * Tip: You can navigate to this screen via the Find filters link on the issue navigator .
+    * Tip: You can navigate to this screen via the Find filters link on the issue navigator.
 * Leave both `Search` and `Owner` blank, and choose MPCV from the `Share With` drop down list, you will see all pre-built filters shared within this MPCV Jira project. Enter your search criteria and click Search to run the search if you know which filter to look for.
 * Your search results are displayed on the same page. Click the name of any issue filter to run it. You can also sort the search results by clicking the column headers.
 
