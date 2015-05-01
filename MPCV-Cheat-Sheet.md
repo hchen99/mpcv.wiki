@@ -18,7 +18,7 @@
 ***
 
 #### Create Issue
-As a MPCV project tracking tool Jira user, in general, you are only allowed to create new issues for `Meeting` and `Meeting Sub-task` issue types as most issues for other issue types are pre-populated.
+As a MPCV project tracking tool Jira user, in general, you are only allowed to create new issues for `Meeting` and `Meeting Sub-task` issue types as most issues of other issue types are pre-populated.
  
 * Click `Create` button at the top of the screen or `Keyboard shortcut: c` to open the `Create Issue` dialog box.
 * Select the relevant Project and Issue Type on the `Create Issue` dialog box.
