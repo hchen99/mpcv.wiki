@@ -127,7 +127,7 @@ A JIRA filter is a saved set of search criteria, similar to a bookmark. Some fil
 * Save a search as a filter
     * Define and run your search as described in Search Issue.
     * Click the `Save as` link above the search results. The `Save Filter` dialog is displayed.
-    * Enter a name for the new filter and click `Submit`. Your filter is created.
+    * Enter a name for the new filter and click `Submit` to save or `Cancel` to discard.
 
 ***
 
