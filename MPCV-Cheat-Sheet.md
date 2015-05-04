@@ -46,7 +46,7 @@ As a MPCV project tracking tool Jira user, in general, you are only allowed to c
 
 #### Search Issue
 
-You can search for issues across projects, versions and components using a range of search criteria. There are three different ways to define: **Quick Search**, **Basic Search**, and **Advanced Search**.
+You can search for issues using a range of search criteria. There are three different ways to define: **Quick Search**, **Basic Search**, and **Advanced Search**.
 
 * **Quick Search**
 
