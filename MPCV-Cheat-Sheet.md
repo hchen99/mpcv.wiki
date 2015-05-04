@@ -2,6 +2,7 @@
 
 
 #### Issue Types
+All issue types are listed as following:
 * `Action`
 * `Action Sub-task`
 * `Architecture`
