@@ -48,7 +48,8 @@ As a MPCV project tracking tool Jira user, in general, you are only allowed to c
 
 You can search for issues across projects, versions and components using a range of search criteria. There are three different ways to define: **Quick Search**, **Basic Search**, and **Advanced Search**.
 
-* Quick Search
+* **Quick Search**
+
     * The `Quick Search` box is located at the top right of your screen. If you type in the key of an issue, you will jump straight to that issue. For example, if you type in 'MPCV-727' (or 'mpcv-727'), and press the Enter you will be redirected to the JIRA issue 'MPCV-727'. 
     * Quick search also enables you to perform 'smart' searches with minimal typing. The more you use this, the more tricks you'll find. Examples:
 
@@ -66,7 +67,9 @@ You can search for issues across projects, versions and components using a range
         * Summary
         * Description
         * Comments
-* Basic Search
+
+* **Basic Search**
+
     * Choose `Issues` > `Search for Issues`. The issue navigator is displayed.
         * If there are existing search criteria, click the `New filter` button to reset the search criteria.
         * If the Basic link is showing (in other words, you are in the Advanced searching mode), click `Basic` to switch search modes. This is what you should see:
@@ -80,7 +83,7 @@ You can search for issues across projects, versions and components using a range
             * JIRA uses Apache Lucene for text indexing, which provides a rich query language. Please see 
 [ Apache Lucene - Query Parser Syntax](http://lucene.apache.org/core/3_3_0/queryparsersyntax.html) for more details.
     
-* Advanced Search
+* **Advanced Search**
 
 The search can be saved as a filter in JIRA, allowing you to recall the same search and run it again or even share it with other users. 
 
