@@ -134,9 +134,13 @@ A JIRA filter is a saved set of search criteria, similar to a bookmark. Some fil
 
 ***
 
-#### Summary vs. Executive Summary
-* `Summary` -- is a required field for the system. In general, it is a short description of what this issue is about. For Meeting issue, it is required to enter the name of the meeting and the date. For Sprint issue, it is pre-generated as `[Team Name] [Release].[Sprint Number]`.
-* `Executive Summary` -- you are advised to document the `Executive Summary` and your assessment including the reasoning/rationale for your `Stoplight Rating` (for `Architecture`/`Architecture Sub-task`, meaning `SAGE Risk` and `FSW Due Date Risk`). This should include facts as well as professionally worded opinions.
+#### Explanation on some fields
 
-#### Comment
-* Add comments for your accumulative statuses of an issue.
+* Summary vs. Executive Summary
+    * `Summary` -- is a required field for the system. In general, it is a short description of what this issue is about. For Meeting issue, it is required to enter the name of the meeting and the date. For Sprint issue, it is pre-generated as `[Team Name] [Release].[Sprint Number]`.
+    * `Executive Summary` -- you are advised to document the `Executive Summary` and your assessment including the reasoning/rationale for your `Stoplight Rating` (for `Architecture`/`Architecture Sub-task`, meaning `SAGE Risk` and `FSW Due Date Risk`). This should include facts as well as professionally worded opinions.
+* Comment -- your accumulative statuses of an issue.
+* Issue Last Change Info -- last change details of an issue including author, date and which field was changed.
+* Last Comment Info -- last comment (only one) of an issue in the form of `[author, date] -- [comment text]`.
+* This Week Comment, Last Week Comment, This Month Comment, and Last Month Comment -- all comments created or updated in this week, last week, this month, and last month respectively.
+
