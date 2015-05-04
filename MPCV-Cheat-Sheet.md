@@ -116,7 +116,7 @@ A JIRA filter is a saved set of search criteria, similar to a bookmark. Some fil
     * Choose Issues > Manage Filters.
     * Click the **My** tab. This tab displays the filters that you've created.
     * Click the name of the filter to run it and display the search results.
-    * Update the search criteria as desired and rerun the query to ensure the update is valid. You will see the word _Edited_ displayed next to your filter name.
+    * Update the search criteria in the text box right above the search results as desired and rerun the query to ensure the update is valid. You will see the word _Edited_ displayed next to your filter name.
     * Click `Save` to overwrite the current filter with the updated search criteria. If you want discard your changes instead, click the arrow next to the save button and select `Discard changes`.
 
 * Clone a Filter
@@ -124,6 +124,10 @@ A JIRA filter is a saved set of search criteria, similar to a bookmark. Some fil
     * Locate the filter you wish to clone, and click the name of the issue filter to run it and display the search results.
     * Update the search criteria as desired. Click the arrow next to the `Save` button, and select `Save` > `Save as` to create a new filter from the existing filter or to discard your changes instead, click `Save` > `Discard changes`.
 
+* Save a search as a filter
+    * Define and run your search as described in Search Issue.
+    * Click the `Save as` link above the search results. The `Save Filter` dialog is displayed.
+    * Enter a name for the new filter and click `Submit`. Your filter is created.
 
 ***
 
