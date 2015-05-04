@@ -97,7 +97,7 @@ You can search for issues using a range of search criteria. There are three diff
 
     * Use Filters
         * Choose `Issues` -> `Search for issues`. 
-            * System filters – _My Open Issues_, _Reported by Me_, _Recently Viewed_, _All Issues_ – and your favorite filters are shown on the left of the issue navigator.
+            * System filters – _My Open Issues_, _Reported by Me_, _Recently Viewed_, _All Issues_ – and your favorite filters are shown on the left of the issue navigator. You also can find shared filters or even create you own as described in later sections.
         * Run a filter by clicking it. Your search results are displayed on the same page.
 
 
