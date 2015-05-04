@@ -46,7 +46,7 @@ As a MPCV project tracking tool Jira user, in general, you are only allowed to c
 
 #### Search Issue
 
-You can search for issues using a range of search criteria. There are three different ways to define search criteria: **Quick Search**, **Basic Search**, and **Advanced Search**. 
+You can search for issues using a range of search criteria. There are three different ways to define search criteria: **Quick Search**, **Basic Search**, and **Advanced Search**. Also, the search can be saved as a filter in JIRA, allowing you to recall the same search and run it again or even share it with other users. So searching issues by recalling a filter is exactly the same as searching issues using search criteria.
 
 * **Quick Search**
 
@@ -85,25 +85,27 @@ You can search for issues using a range of search criteria. There are three diff
     
 * **Advanced Search**
 
+    An advanced search allows you to use structured queries to search for JIRA issues. When you perform an advanced search, you are using the JIRA Query Language (JQL).
+
     * Perform an advanced search
+
         * Choose Issues > Search for Issues. The issue navigator will be displayed.
             * If there are existing search criteria, click the New filter button to reset the search criteria.
             * If the Advanced link is showing, click it to switch to advanced searching.
-        * Type your query using the fields, operators and field values or functions as stated earlier.
+
+        * Type your query using the [fields](https://confluence.atlassian.com/display/JIRA063/Advanced+Searching+-+Fields+Reference), [operators](https://confluence.atlassian.com/display/JIRA063/Advanced+Searching+-+Operators+Reference) and field values or [functions](https://confluence.atlassian.com/display/JIRA063/Advanced+Searching+Functions).
+
+            * For example, the following query will find all issues ordered by `Item #` in the "MPCV Project Management" project with issue type is either Architecture or Architecture Sub-task and they are just updated today:
+
+            ![project = "MPCV Project Management" AND issuetype in (Architecture, "Architecture Sub-task") AND updated >= startOfDay() AND updated <= endOfDay() ORDER BY "Item #"](https://github.com/hchen99/mpcv/blob/master/images/mpcv_advanced_search.jpg)
+
         * Click the Search button to run your query.
 
-An advanced search allows you to use structured queries to search for JIRA issues. When you perform an advanced search, you are using the JIRA Query Language (JQL).
-
-A simple query in JQL (also known as a 'clause') consists of a [field](https://confluence.atlassian.com/display/JIRA063/Advanced+Searching+-+Fields+Reference), followed by an [operator](https://confluence.atlassian.com/display/JIRA063/Advanced+Searching+-+Operators+Reference), followed by one or more values or [functions](https://confluence.atlassian.com/display/JIRA063/Advanced+Searching+Functions).
-
-For example, the following query will find all issues ordered by `Item #` in the "MPCV Project Management" project with issue type is either Architecture or Architecture Sub-task and they are just updated today:
-![project = "MPCV Project Management" AND issuetype in (Architecture, "Architecture Sub-task") AND updated >= startOfDay() AND updated <= endOfDay() ORDER BY "Item #"](https://github.com/hchen99/mpcv/blob/master/images/mpcv_advanced_search.jpg)
-
-* The search can be saved as a filter in JIRA, allowing you to recall the same search and run it again or even share it with other users. So, many times you can just run the existing filters to issues.
-    * Use Filters - you also
+    * Use Filters
         * Choose `Issues` -> `Search for issues`. 
             * System filters – _My Open Issues_, _Reported by Me_, _Recently Viewed_, _All Issues_ – and your favorite filters are shown on the left of the issue navigator.
         * Run a filter by clicking it. Your search results are displayed on the same page.
+
 
 ***
 
