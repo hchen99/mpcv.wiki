@@ -73,7 +73,7 @@ You can search for issues using a range of search criteria. There are three diff
     * Choose `Issues` > `Search for Issues`. The issue navigator is displayed.
         * If there are existing search criteria, click the `New filter` button to reset the search criteria.
         * If the Basic link is showing (in other words, you are in the Advanced searching mode), click `Basic` to switch search modes. This is what you should see:
-
+![](https://github.com/hchen99/mpcv/blob/master/images/basic_searching.png)
 
     * Enter the criteria for the search. You can search against specific fields and/or search for specific text, as described below:
         * Searching against specified fields — To search against specified fields, you need to select the fields then specify the fields values that you want to find.
