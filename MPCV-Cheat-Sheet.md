@@ -93,9 +93,10 @@ The search can be saved as a filter in JIRA, allowing you to recall the same sea
     * Run a filter by clicking it. Your search results are displayed on the same page.
 
 * Perform advanced search
+
 An advanced search allows you to use structured queries to search for JIRA issues. When you perform an advanced search, you are using the JIRA Query Language (JQL).
 
-A simple query in JQL (also known as a 'clause') consists of a field, followed by an operator, followed by one or more values or [functions](https://confluence.atlassian.com/display/JIRA063/Advanced+Searching+Functions).
+A simple query in JQL (also known as a 'clause') consists of a [field](https://confluence.atlassian.com/display/JIRA063/Advanced+Searching+-+Fields+Reference), followed by an [operator](https://confluence.atlassian.com/display/JIRA063/Advanced+Searching+-+Operators+Reference), followed by one or more values or [functions](https://confluence.atlassian.com/display/JIRA063/Advanced+Searching+Functions).
 
 For example, the following query will find all issues ordered by `Item #` in the "MPCV Project Management" project with issue type is either Architecture or Architecture Sub-task and they are just updated today:
 ![project = "MPCV Project Management" AND issuetype in (Architecture, "Architecture Sub-task") AND updated >= startOfDay() AND updated <= endOfDay() ORDER BY "Item #"](https://github.com/hchen99/mpcv/blob/master/images/mpcv_advanced_search.jpg)
