@@ -104,7 +104,7 @@ The search can be saved as a filter in JIRA, allowing you to recall the same sea
     * **Search** - allows you to search all filters that you can see. It is selected by default after `Manage Filters `is selected. 
 * Click the `Search` tab. The issue filter Search will display. 
     * Tip: You can navigate to this screen via the `Find filters` link on the issue navigator located on the left top.
-* Leave both `Search` and `Owner` blank, and choose `Project` from `Share With` and `MPCV Project Management` from the project list and `All` from the role list, you will see all shared filters shared within the selected Jira project. Alternatively, enter your search criteria and click `Search` to run the search if you know which filter to look for.
+* Leave both `Search` and `Owner` blank, and choose `Project` from `Share With` and `MPCV Project Management` from the project list and `All` from the role list, click `Search` to see all filters shared within the selected Jira project. Alternatively, enter your search criteria and click `Search` to run the search if you know which filter to look for.
 * Your search results are displayed on the same page. Click the name of any issue filter to run it. You can also sort the search results by clicking the column headers.
 
 ***
