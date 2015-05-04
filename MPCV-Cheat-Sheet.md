@@ -67,7 +67,7 @@ There are many ways you can search for issues.
         * Comments
 * Basic Search
     * Choose `Issues` > `Search for Issues`. The issue navigator is displayed.
-        * If there are existing search criteria, click the New filter button to reset the search criteria.
+        * If there are existing search criteria, click the `New filter` button to reset the search criteria.
         * If the Basic link is showing (in other words, you are in the Advanced searching mode), click `Basic` to switch search modes. This is what you should see:
 <basic search img>
 
@@ -125,7 +125,10 @@ A JIRA filter is a saved set of search criteria, similar to a bookmark. Some fil
     * Update the search criteria as desired. Click the arrow next to the `Save` button, and select `Save` > `Save as` to create a new filter from the existing filter or to discard your changes instead, click `Save` > `Discard changes`.
 
 * Save a search as a filter
-    * Define and run your search as described in Search Issue.
+    * Define and run your search. See Search Issue for more details. 
+        * `Issues` > `Search for Issues`, if there are existing search criteria, click the `New filter` button to reset the search criteria.
+        * Select either `Basic` or `Advanced` to define search criteria.
+        * Click the search glass icon button or hit enter from any search text box to run the search.
     * Click the `Save as` link above the search results. The `Save Filter` dialog is displayed.
     * Enter a name for the new filter and click `Submit` to save or `Cancel` to discard.
 
