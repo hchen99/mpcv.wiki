@@ -50,9 +50,7 @@ You can search for issues using a range of search criteria. There are three diff
 
 * **Quick Search**
 
-    * The `Quick Search` box is located at the top right of your screen as following:
-
- If you type in the key of an issue, you will jump straight to that issue. For example, if you type in 'MPCV-727' (or 'mpcv-727'), and press the Enter you will be redirected to the JIRA issue 'MPCV-727'. 
+    * The `Quick Search` box is located at the top right of your screen ![Quick Search](https://github.com/hchen99/mpcv/blob/master/images/mpcv_quick_search_box.jpg) If you type in the key of an issue, you will jump straight to that issue. For example, if you type in 'MPCV-727' (or 'mpcv-727'), and press the Enter you will be redirected to the JIRA issue 'MPCV-727'. 
     * Quick search also enables you to perform 'smart' searches with minimal typing. The more you use this, the more tricks you'll find. Examples:
 
     Search Text | Description
