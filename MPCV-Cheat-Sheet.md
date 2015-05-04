@@ -39,7 +39,7 @@ As a MPCV project tracking tool Jira user, in general, you are only allowed to c
         * Even though you always can click the pencil icon to edit any editable field shown on the 'view issue' page inline, the `Edit Issue` dialog box shows all fields associated with the selected issue type. On 'view issue' page, only fields that have values are displayed. Also 'view issue' page displays a lot of other information regarding this particular issue, it is divided into several areas with `Details`, `Description`, `Sub-Tasks` (if available), `Activity` on the left and and `People` and `Date` on the right. You could get overwhelmed by the rich information on the screen and wonder where some specific fields are. If this is the case, bringing up `Edit Issue` could give you a big relief :-)
         * Tip: `Keyboard shortcut: ,` then enter or select the desired field name to edit a particular field. 
         
-* Modify your issue's details in the appropriate fields of the `Edit Issue` dialog box.
+* Modify your issue's details in the appropriate fields of the `Edit Issue` dialog box. A brief description is shown under each field to help you to figure out what to input for that field.
 * Click the `Update` button to save your changes or `Cancel` to discard the change.
 
 ***
