@@ -92,6 +92,9 @@ The search can be saved as a filter in JIRA, allowing you to recall the same sea
         * System filters – _My Open Issues_, _Reported by Me_, _Recently Viewed_, _All Issues_ – and your favorite filters are shown on the left of the issue navigator.
     * Run a filter by clicking it. Your search results are displayed on the same page.
 
+* Perform advanced search
+An advanced search allows you to use structured queries to search for JIRA issues. When you perform an advanced search, you are using the JIRA Query Language (JQL). Please see [JIRA 6.3 Advanced Searching Functions](https://confluence.atlassian.com/display/JIRA063/Advanced+Searching+Functions)
+
 ***
 
 #### Locate Shared Filters
