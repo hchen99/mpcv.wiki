@@ -5,6 +5,7 @@
 * [Create Issue](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#create-issue)
 * [Edit Issue](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#edit-issue)
 * [Search Issue](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#search-issue)
+    * [Quick Search](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#quick-search)
 * [Locate Shared Filters](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#locate-shared-filters)
 * [Create Personal Filters](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#create-personal-filters)
 * [Explanation on some filters](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#explanation-on-some-fields)
@@ -55,9 +56,9 @@ As a MPCV project tracking tool Jira user, in general, you are only allowed to c
 
 #### Search Issue
 
-You can search for issues using a range of search criteria. There are three different ways to define search criteria: **Quick Search**, **Basic Search**, and **Advanced Search**. Also, the search can be saved as a filter in JIRA, allowing you to recall the same search and run it again or even share it with other users. So searching issues by recalling a filter is exactly the same as searching issues using search criteria.
+You can search for issues using a range of search criteria. There are three different ways to define search criteria: [Quick Search](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#quick-search), [Basic Search](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#basic-search), and [Advanced Search](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#advanced-search). Also, the search can be saved as a filter in JIRA, allowing you to recall the same search and run it again or even share it with other users. So searching issues by recalling a filter is exactly the same as searching issues using search criteria.
 
-* **Quick Search**
+* ##### Quick Search
 
     * The `Quick Search` box is located at the top right of your screen as:
 ![Quick Search](https://github.com/hchen99/mpcv/blob/master/images/mpcv_quick_search_box.jpg) 
@@ -80,7 +81,7 @@ You can search for issues using a range of search criteria. There are three diff
         * Description
         * Comments
 
-* **Basic Search**
+* ##### Basic Search
 
     * Choose `Issues` > `Search for Issues`. The issue navigator is displayed.
         * If there are existing search criteria, click the `New filter` button to reset the search criteria.
@@ -95,7 +96,7 @@ You can search for issues using a range of search criteria. There are three diff
             * JIRA uses Apache Lucene for text indexing, which provides a rich query language. Please see 
 [ Apache Lucene - Query Parser Syntax](http://lucene.apache.org/core/3_3_0/queryparsersyntax.html) for more details.
     
-* **Advanced Search**
+* ##### Advanced Search
 
     An advanced search allows you to use structured queries to search for JIRA issues. When you perform an advanced search, you are using the JIRA Query Language (JQL).
     * Perform an advanced search
