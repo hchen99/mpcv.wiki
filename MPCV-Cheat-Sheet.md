@@ -28,6 +28,7 @@ All issue types are listed as following:
 * `Sprint`
 * `Sprint Sub-task`
 
+[Top](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet)
 ***
 
 #### Create Issue
@@ -43,6 +44,7 @@ As a MPCV project tracking tool Jira user, in general, you are only allowed to c
             * Optional: To create a series of similar issues – with the same Project and Issue Type – check the `Create another` at the bottom of the dialog.
 * Click `Create` to save or `Cancel` to discard.
 
+[Top](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet)
 ***
 
 #### Edit Issue
@@ -54,6 +56,7 @@ As a MPCV project tracking tool Jira user, in general, you are only allowed to c
 * Modify your issue's details in the appropriate fields of the `Edit Issue` dialog box. A brief description is shown under each field to help you to figure out what to input for that field.
 * Click the `Update` button to save your changes or `Cancel` to discard the change.
 
+[Top](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet)
 ***
 
 #### Search Issue
@@ -115,7 +118,7 @@ You can search for issues using a range of search criteria. There are three diff
             * System filters – _My Open Issues_, _Reported by Me_, _Recently Viewed_, _All Issues_ – and your favorite filters are shown on the left of the issue navigator. You also can find shared filters or even create you own as described in later sections.
         * Run a filter by clicking it. Your search results are displayed on the same page.
 
-
+[Top](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet)
 ***
 
 #### Locate Shared Filters
@@ -135,6 +138,7 @@ You can search for issues using a range of search criteria. There are three diff
 * Leave both `Search` and `Owner` blank, and choose `Project` from `Share With` and `MPCV Project Management` from the project list and `All` from the role list, click `Search` to see all filters shared within the selected Jira project. Alternatively, enter your search criteria and click `Search` to run the search if you know which filter to look for.
 * Your search results are displayed on the same page. Click the name of any issue filter to run it. You can also sort the search results by clicking the column headers.
 
+[Top](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet)
 ***
 
 #### Create Personal Filters
@@ -160,6 +164,7 @@ A JIRA filter is a saved set of search criteria, similar to a bookmark. Some fil
     * Click the `Save as` link above the search results. The `Save Filter` dialog is displayed.
     * Enter a name for the new filter and click `Submit` to save or `Cancel` to discard.
 
+[Top](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet)
 ***
 
 #### Explanation on some fields
@@ -171,4 +176,6 @@ A JIRA filter is a saved set of search criteria, similar to a bookmark. Some fil
 * Issue Last Change Info -- the latest change details of an issue including author, date and which field was changed.
 * Last Comment Info -- the latest comment of an issue in the form of `[author, date] -- [comment text]`.
 * This Week Comment, Last Week Comment, This Month Comment, and Last Month Comment -- all comments of an issue created or updated in this week, last week, this month, and last month respectively.
+
+[Top](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet)
 
