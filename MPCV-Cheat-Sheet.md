@@ -11,6 +11,8 @@
 * [Locate Shared Filters](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#locate-shared-filters)
 * [Create Personal Filters](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#create-personal-filters)
 * [Explanation on some filters](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#explanation-on-some-fields)
+* [Manage Dashboard](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#manage-dashboard)
+    * [Create Dashboard](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#create-dashboard)
 
 
 #### Issue Types
@@ -178,4 +180,19 @@ A JIRA filter is a saved set of search criteria, similar to a bookmark. Some fil
 * This Week Comment, Last Week Comment, This Month Comment, and Last Month Comment -- all comments of an issue created or updated in this week, last week, this month, and last month respectively.
 
 [Top](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#mpcv-cheat-sheet)
+
+#### Manage Dashboard
+
+The dashboard that you see when you first start using JIRA is a "default" dashboard that has been configured by your JIRA administrator. You cannot edit the default dashboard; but you can easily create your own dashboard, which you can then customize as you wish.
+
+##### Create Dashboard
+
+* At the top right of the _Dashboard_ page, click the `Tools` menu. Select either `Create Dashboard` to create a blank dashboard, or `Copy Dashboard` to create a copy of the dashboard you are currently viewing.
+* Or select `Dashboard` (top left) -> `Manage Dashboards` on any page and then click `Create new dashboard` button to create a new dashboard.
+    * Create New Dashboard page looks like this:
+    * If `Start From` selection is _Blank dashboard_, it will be a blank new dashboard. Otherwise, the selected dashboard will be copied to the new dashboard.
+    * Click `Add` to create or `Cancel` to discard.
+
+
+
 
