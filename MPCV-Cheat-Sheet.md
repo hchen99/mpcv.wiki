@@ -1,5 +1,13 @@
 ### MPCV Cheat Sheet
-Table of Contents
+#### Table of Contents
+
+* [Issue Types](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#issue-types)
+* [Create Issue](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#create-issue)
+* [Edit Issue](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#edit-issue)
+* [Search Issue](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#search-issue)
+* [Locate Shared Filters(https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#locate-shared-filters)
+* [Create Personal Filters](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#create-personal-filters)
+* [Explanation on some filters](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#explanation-on-some-filters)
 
 
 #### Issue Types
