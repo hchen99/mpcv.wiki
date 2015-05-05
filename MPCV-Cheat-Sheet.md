@@ -183,7 +183,7 @@ A JIRA filter is a saved set of search criteria, similar to a bookmark. Some fil
 
 #### Manage Dashboard
 
-The dashboard that you see when you first start using JIRA is a "default" dashboard that has been configured by your JIRA administrator. You cannot edit the default dashboard; but you can easily create your own dashboard, which you can then customize as you wish.
+The dashboard that you see when you first start using JIRA is a System Dashboard owned by the System. You cannot edit the default dashboard; but you can easily create your own dashboard, which you can then customize as you wish.
 
 ##### Create Dashboard
 
