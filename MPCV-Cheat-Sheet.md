@@ -6,6 +6,8 @@
 * [Edit Issue](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#edit-issue)
 * [Search Issue](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#search-issue)
     * [Quick Search](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#quick-search)
+    * [Basic Search](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#quick-search)
+    * [Advanced Search](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#quick-search)
 * [Locate Shared Filters](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#locate-shared-filters)
 * [Create Personal Filters](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#create-personal-filters)
 * [Explanation on some filters](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#explanation-on-some-fields)
