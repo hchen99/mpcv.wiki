@@ -10,7 +10,6 @@
     * [Advanced Search](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#quick-search)
 * [Locate Shared Filters](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#locate-shared-filters)
 * [Create Personal Filters](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#create-personal-filters)
-* [Explanation on some fields](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#explanation-on-some-fields)
 * [Manage Dashboard](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#manage-dashboard)
     * [Create Dashboard](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#create-dashboard)
     * [Choose Dashboard Layout](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#choose-dashboard-layout)
@@ -18,7 +17,7 @@
         * [Example: Add Assigned to Me Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#example-add-assigned-to-me-gadget)
     * [Move Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#move-gadget)
     * [Remove Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#remove-gadget)
-
+* [Explanation on some fields](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#explanation-on-some-fields)
 
 
 
@@ -176,18 +175,6 @@ A JIRA filter is a saved set of search criteria, similar to a bookmark. Some fil
 [Top](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#mpcv-cheat-sheet)
 ***
 
-#### Explanation on some fields
-
-* Summary vs. Executive Summary
-    * `Summary` -- is a required field for the system. In general, it is a short description of what this issue is about. For Meeting issue, it is required to enter the name of the meeting and the date. For Sprint issue, it is pre-generated as `[Team Name] [Release].[Sprint Number]`.
-    * `Executive Summary` -- you are advised to document the `Executive Summary` and your assessment including the reasoning/rationale for your `Stoplight Rating` (for `Architecture`/`Architecture Sub-task`, meaning `SAGE Risk` and `FSW Due Date Risk`). This should include facts as well as professionally worded opinions.
-* Comment -- your accumulative statuses of an issue.
-* Issue Last Change Info -- the latest change details of an issue including author, date and which field was changed.
-* Last Comment Info -- the latest comment of an issue in the form of `[author, date] -- [comment text]`.
-* This Week Comment, Last Week Comment, This Month Comment, and Last Month Comment -- all comments of an issue created or updated in this week, last week, this month, and last month respectively.
-
-[Top](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#mpcv-cheat-sheet)
-
 #### Manage Dashboard
 
 The dashboard that you see when you first start using JIRA is a System Dashboard owned by the System. You cannot edit the default dashboard; but you can easily create your own dashboard, which you can then customize as you wish.
@@ -239,4 +226,15 @@ To move the gadget to a different position on the dashboard, simply drag-and-dro
 ![](https://github.com/hchen99/mpcv/blob/master/images/remove_gadget.jpg)
 * Click `Delete` to remove the gadget from your dashboard.
 
+#### Explanation on some fields
+
+* Summary vs. Executive Summary
+    * `Summary` -- is a required field for the system. In general, it is a short description of what this issue is about. For Meeting issue, it is required to enter the name of the meeting and the date. For Sprint issue, it is pre-generated as `[Team Name] [Release].[Sprint Number]`.
+    * `Executive Summary` -- you are advised to document the `Executive Summary` and your assessment including the reasoning/rationale for your `Stoplight Rating` (for `Architecture`/`Architecture Sub-task`, meaning `SAGE Risk` and `FSW Due Date Risk`). This should include facts as well as professionally worded opinions.
+* Comment -- your accumulative statuses of an issue.
+* Issue Last Change Info -- the latest change details of an issue including author, date and which field was changed.
+* Last Comment Info -- the latest comment of an issue in the form of `[author, date] -- [comment text]`.
+* This Week Comment, Last Week Comment, This Month Comment, and Last Month Comment -- all comments of an issue created or updated in this week, last week, this month, and last month respectively.
+
+[Top](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#mpcv-cheat-sheet)
 
