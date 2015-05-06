@@ -210,7 +210,7 @@ To choose a different layout for your dashboard page (e.g. three columns instead
 
 ##### Add Gadget
 
-* At the top right of the Dashboard, click the 'Add Gadget' link.
+* At the top right of the Dashboard, click the `Add Gadget` link.
 * A selection of gadgets will be displayed:
 ![](https://github.com/hchen99/mpcv/blob/master/images/gadget_selection.jpg)
     * Select a category on the left to restrict the list of gadgets on the right to that category.
@@ -227,7 +227,7 @@ To choose a different layout for your dashboard page (e.g. three columns instead
     * Number of Results — type the number of issues you would like the gadget to display per page (maximum 50, default to 10).
     * Fields to display — select the issue fields to display as columns. Drag and drop to re-order.
     * Refresh Interval — select how often you want the gadget to update the list of issues (never / every 15 minutes / every 30 minutes / every hour / every two hours).
-    * Click the Save button. Now you should see something like the following on your dashboard:
+    * Click the `Save` button. Now you should see something like the following on your dashboard:
 ![](https://github.com/hchen99/mpcv/blob/master/images/assigned_to_me_on_dashboard.jpg)
 
 ##### Move Gadget
@@ -237,6 +237,6 @@ To move the gadget to a different position on the dashboard, simply drag-and-dro
 * Hold your mouse over the top right corner of the gadget, until a down-arrow appears.
 * Click the down-arrow to display the menu:
 ![](https://github.com/hchen99/mpcv/blob/master/images/remove_gadget.jpg)
-* Click 'Delete'.
+* Click `Delete` to remove the gadget from your dashboard.
 
 
