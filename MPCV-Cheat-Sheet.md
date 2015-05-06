@@ -4,6 +4,7 @@
 * [Issue Types](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#issue-types)
 * [Create Issue](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#create-issue)
 * [Edit Issue](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#edit-issue)
+* [Transition Issue](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#transition-issue)
 * [Search Issue](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#search-issue)
     * [Quick Search](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#quick-search)
     * [Basic Search](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#quick-search)
@@ -65,6 +66,22 @@ As a MPCV project tracking tool Jira user, in general, you are only allowed to c
 * Click the `Update` button to save your changes or `Cancel` to discard the change.
 
 [Top](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#mpcv-cheat-sheet)
+***
+
+#### Transition Issue
+A JIRA _workflow_ is the set of statuses and transitions that an issue goes through during its life-cycle. Each MPCV Jira issue type has a different workflow associated with it. Each issue has a status, which indicates where the issue currently is in its _life-cycle_ (_workflow_). JIRA does not allow arbitrary change of the issue status - Issue must go through a _workflow_ transition. The following example uses Meeting issue type _workflow_ to demonstrate how to transition an issue or change its status.
+* Meeting Issue Workflow
+    * Click `View Workflow` next to the current issue status on the issue view screen top **Details** area.
+    * `Meeting Issue workflow` pop-up window will be displayed and the workflow is as (you can mouse over objects to see transition names):
+![](https://github.com/hchen99/mpcv/blob/master/images/meeting_workflow.jpg)
+        * In this case, there are 3 statuses that are: `NEW`, `IN PROGRESS`, `COMPLETED`. `NEW` can be transitioned to `IN PROGRESS` through _In Progress_ and `IN PROGRESS` can be transitioned to `COMPLETED` through _Completed_. `COMPLETED` can be transitioned back to `IN PROGRESS` through _In Progress_ in case meetings are re-opened. 
+
+* Transition from NEW to IN PROGRESS 
+    * You should see the transition name for transitioning to next workflow status from the buttons above **Details** area. Since this particular issue's status is `NEW`, the transition name you see is _In Progress_ as a button. 
+![](https://github.com/hchen99/mpcv/blob/master/images/meeting_new.jpg)
+    * Click `In Progress` to transition this issue from `NEW` to `IN PROGRESS`. You should see that the issue status is changed from `NEW` to `IN PROGRESS`. And the `In Progress` button is changed to `Completed`.
+![](https://github.com/hchen99/mpcv/blob/master/images/meeting_inprogress.jpg)
+
 ***
 
 #### Search Issue
