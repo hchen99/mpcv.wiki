@@ -7,8 +7,8 @@
 * [Transition Issue](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#transition-issue)
 * [Search Issue](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#search-issue)
     * [Quick Search](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#quick-search)
-    * [Basic Search](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#quick-search)
-    * [Advanced Search](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#quick-search)
+    * [Basic Search](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#basic-search)
+    * [Advanced Search](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#advanced-search)
 * [Locate Shared Filters](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#locate-shared-filters)
 * [Create Personal Filters](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#create-personal-filters)
 * [Manage Dashboard](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#manage-dashboard)
@@ -37,7 +37,7 @@ All issue types are listed as following:
 * `Sprint`
 * `Sprint Sub-task`
 
-[Top](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#mpcv-cheat-sheet)
+[Top](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#mpcv-tracking_tool_cheat-sheet)
 ***
 
 #### Create Issue
