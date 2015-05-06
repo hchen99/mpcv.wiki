@@ -83,6 +83,7 @@ A JIRA _workflow_ is the set of statuses and transitions that an issue goes thro
     * Click `In Progress` to transition this issue from `NEW` to `IN PROGRESS`. You should see that the issue status is changed from `NEW` to `IN PROGRESS`. And the `In Progress` button is changed to `Completed` as it is the next transition for the issue to be transitioned to the next status.
 ![](https://github.com/hchen99/mpcv/blob/master/images/meeting_inprogress.jpg)
 
+[Top](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#mpcv-cheat-sheet)
 ***
 
 #### Search Issue
@@ -244,6 +245,7 @@ To move the gadget to a different position on the dashboard, simply drag-and-dro
 ![](https://github.com/hchen99/mpcv/blob/master/images/remove_gadget.jpg)
 * Click `Delete` to remove the gadget from your dashboard.
 
+[Top](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#mpcv-cheat-sheet)
 ***
 
 #### Explanation on some fields
