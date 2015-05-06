@@ -15,7 +15,7 @@
     * [Create Dashboard](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#create-dashboard)
     * [Choose Dashboard Layout](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#choose-dashboard-layout)
     * [Add Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#add-gadgte)
-        * [Example: Add Assigned To Me Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#examples-add-assigned-to-me-gadget)
+        * [Example: Add Assigned To Me Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#example-add-assigned-to-me-gadget)
     * [Move Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#move-gadget)
     * [Remove Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#remove-gadget)
 
@@ -203,12 +203,40 @@ The dashboard that you see when you first start using JIRA is a System Dashboard
 
 ##### Choose Dashboard Layout
 
+To choose a different layout for your dashboard page (e.g. three columns instead of two):
+* At the top right of the Dashboard, click the `Edit Layout` link. A selection of layouts will be displayed:
+![](https://github.com/hchen99/mpcv/blob/master/images/dashboard-config.png)
+* Your current layout is selected by default. Click your preferred layout to change or click `Close` to close the layout selection window without changing your current dashboard layout.
+
 ##### Add Gadget
 
+* At the top right of the Dashboard, click the 'Add Gadget' link.
+* A selection of gadgets will be displayed:
+![](https://github.com/hchen99/mpcv/blob/master/images/gadget_selection.jpg)
+    * Select a category on the left to restrict the list of gadgets on the right to that category.
+* Click the `Add it now` button beneath your chosen gadget. Continue to add more gadgets as needed
+* Click the `Close` to return to your Dashboard.
+    * If the gadget you have selected requires configuration, you will be presented with the gadget's configuration page(s) on your dashboard. Configure appropriately and click `Save` for each gadget.
+
 ###### Example: Add Assigned To Me Gadget
+* Go to your JIRA dashboard and click `Add Gadget` on top right.
+* The Gadget Directory will appear. Locate the **Assigned to Me** gadget and click the `Add it Now` button. 
+* Then click `Close` at the bottom of the Gadget Directory.
+* The **Assigned to Me** gadget will appear on your dashboard as follows:
+![](https://github.com/hchen99/mpcv/blob/master/images/assigned_to_me.jpg)
+    * Number of Results — type the number of issues you would like the gadget to display per page (maximum 50, default to 10).
+    * Fields to display — select the issue fields to display as columns. Drag and drop to re-order.
+    * Refresh Interval — select how often you want the gadget to update the list of issues (never / every 15 minutes / every 30 minutes / every hour / every two hours).
+    * Click the Save button. Now you should see something like the following on your dashboard:
+![](https://github.com/hchen99/mpcv/blob/master/images/assigned_to_me_on_dashboard.jpg)
 
 ##### Move Gadget
+To move the gadget to a different position on the dashboard, simply drag-and-drop. 
 
 ##### Remove Gadget
+* Hold your mouse over the top right corner of the gadget, until a down-arrow appears.
+* Click the down-arrow to display the following menu:
+https://github.com/hchen99/mpcv/blob/master/images/remove_gadget.jpg
+* Click 'Delete'.
 
 
