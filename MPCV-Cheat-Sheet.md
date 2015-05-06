@@ -15,7 +15,7 @@
     * [Create Dashboard](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#create-dashboard)
     * [Choose Dashboard Layout](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#choose-dashboard-layout)
     * [Add Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#add-gadget)
-        * [Example: Add Assigned To Me Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#example-add-assigned-to-me-gadget)
+        * [Example: Add Assigned to Me Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#example-add-assigned-to-me-gadget)
     * [Move Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#move-gadget)
     * [Remove Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#remove-gadget)
 
@@ -218,7 +218,7 @@ To choose a different layout for your dashboard page (e.g. three columns instead
 * Click the `Close` to return to your Dashboard.
     * If the gadget you have selected requires configuration, you will be presented with the gadget's configuration page(s) on your dashboard. Configure appropriately and click `Save` for each gadget.
 
-###### Example: Add Assigned To Me Gadget
+###### Example: Add Assigned to Me Gadget
 * Go to your JIRA dashboard and click `Add Gadget` on top right.
 * The Gadget Directory will appear. Locate the **Assigned to Me** gadget and click the `Add it Now` button. 
 * Then click `Close` at the bottom of the Gadget Directory.
