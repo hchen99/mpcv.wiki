@@ -14,7 +14,7 @@
 * [Manage Dashboard](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#manage-dashboard)
     * [Create Dashboard](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#create-dashboard)
     * [Choose Dashboard Layout](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#choose-dashboard-layout)
-    * [Add Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#add-gadgte)
+    * [Add Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#add-gadget)
         * [Example: Add Assigned To Me Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#example-add-assigned-to-me-gadget)
     * [Move Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#move-gadget)
     * [Remove Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#remove-gadget)
@@ -235,7 +235,7 @@ To move the gadget to a different position on the dashboard, simply drag-and-dro
 
 ##### Remove Gadget
 * Hold your mouse over the top right corner of the gadget, until a down-arrow appears.
-* Click the down-arrow to display the following menu:
+* Click the down-arrow to display the menu:
 ![](https://github.com/hchen99/mpcv/blob/master/images/remove_gadget.jpg)
 * Click 'Delete'.
 
