@@ -1,4 +1,4 @@
-### MPCV Cheat Sheet
+
 #### Table of Contents
 
 * [Issue Types](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#issue-types)
