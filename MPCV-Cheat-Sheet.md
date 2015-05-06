@@ -226,6 +226,8 @@ To move the gadget to a different position on the dashboard, simply drag-and-dro
 ![](https://github.com/hchen99/mpcv/blob/master/images/remove_gadget.jpg)
 * Click `Delete` to remove the gadget from your dashboard.
 
+***
+
 #### Explanation on some fields
 
 * Summary vs. Executive Summary
