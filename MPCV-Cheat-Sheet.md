@@ -13,6 +13,13 @@
 * [Explanation on some fields](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#explanation-on-some-fields)
 * [Manage Dashboard](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#manage-dashboard)
     * [Create Dashboard](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#create-dashboard)
+    * [Choose Dashboard Layout](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#choose-dashboard-layout)
+    * [Add Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#add-gadgte)
+        * [Example: Add Assigned To Me Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#examples-add-assigned-to-me-gadget)
+    * [Move Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#move-gadget)
+    * [Remove Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Cheat-Sheet#remove-gadget)
+
+
 
 
 #### Issue Types
@@ -190,9 +197,18 @@ The dashboard that you see when you first start using JIRA is a System Dashboard
 * At the top right of the _Dashboard_ page, click the `Tools` menu. Select either `Create Dashboard` to create a blank dashboard, or `Copy Dashboard` to create a copy of the dashboard you are currently viewing.
 * Or select `Dashboard` (top left) -> `Manage Dashboards` on any page and then click `Create new dashboard` (top right) button to create a new dashboard.
     * Create New Dashboard page looks like this:
-    * If `Start From` selection is _Blank dashboard_, it will be a blank new dashboard. Otherwise, the selected dashboard will be copied to the new dashboard.
+![New Dashboard image is not available!](https://github.com/hchen99/mpcv/blob/master/images/new_dashboard.jpg)
+    * If `Start From` selection is _Blank dashboard_, it will be a blank new dashboard with no gadgets. Otherwise, the selected dashboard whose gadgets will be copied to the new dashboard. The dashboard will be added to your favorites by default. Toggle the star to add/remove it to/from your favorites. You also can share this dashboard as you wish.
     * Click `Add` to create or `Cancel` to discard.
 
+##### Choose Dashboard Layout
 
+##### Add Gadget
+
+###### Example: Add Assigned To Me Gadget
+
+##### Move Gadget
+
+##### Remove Gadget
 
 
