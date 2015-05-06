@@ -236,7 +236,7 @@ To move the gadget to a different position on the dashboard, simply drag-and-dro
 ##### Remove Gadget
 * Hold your mouse over the top right corner of the gadget, until a down-arrow appears.
 * Click the down-arrow to display the following menu:
-https://github.com/hchen99/mpcv/blob/master/images/remove_gadget.jpg
+![](https://github.com/hchen99/mpcv/blob/master/images/remove_gadget.jpg)
 * Click 'Delete'.
 
 
