@@ -215,6 +215,7 @@ JIRA lets you change the columns of the table of search results for any search r
 This example shows how to create your own filter by copying a shared one and then configure the columns as needed.
 * Click `Issues`->`Manage Filters`->`Search`-> then `Search` button by leaving all searching criteria as is, all filters that are shared with anyone cross the project are listed.
 * Click `All Meeting Issues` (notice that this filter is owned by _Test Account (templates)_ and is shared with _**Project** MPCV Project Management_.
+
 ![](https://github.com/hchen99/mpcv/blob/master/images/all_meeting_issues.jpg)
 
 * Click change view icon ![](https://github.com/hchen99/mpcv/blob/master/images/change_view_icon.jpg) on top right to change to `List View` if it is not in `List View`.
