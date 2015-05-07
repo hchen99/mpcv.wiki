@@ -296,6 +296,12 @@ To move the gadget to a different position on the dashboard, simply drag-and-dro
     * `Summary` -- is a required field for the system. In general, it is a short description of what this issue is about. For Meeting issue, it is required to enter the name of the meeting and the date. For Sprint issue, it is pre-generated as `[Team Name] [Release].[Sprint Number]`.
     * `Executive Summary` -- you are advised to document the `Executive Summary` and your assessment including the reasoning/rationale for your `Stoplight Rating` (for `Architecture`/`Architecture Sub-task`, meaning `SAGE Risk` and `FSW Due Date Risk`). This should include facts as well as professionally worded opinions.
 * Comment -- your accumulative statuses of an issue.
+* Stoplight Indicator -- it is important to update this field as it could easily show the overall status of an issue.
+    * Red - Requires Mgmt Attention
+    * Yellow - Progress is at Risk
+    * Green - Progress is Good
+    * White - None/Not Yet Assessed
+    * Black - No Oversight/Insight
 * Issue Last Change Info -- the latest change details of an issue including author, date and which field was changed.
 * Last Comment Info -- the latest comment of an issue in the form of `[author, date] -- [comment text]`.
 * This Week Comment, Last Week Comment, This Month Comment, and Last Month Comment -- all comments of an issue created or updated in this week, last week, this month, and last month respectively.
