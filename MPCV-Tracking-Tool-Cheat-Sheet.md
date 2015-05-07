@@ -12,7 +12,7 @@
 * [Locate Shared Filters](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#locate-shared-filters)
 * [Create Personal Filters](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#create-personal-filters)
 * [Configure Filter Result Columns](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#configure-filter-result-columns)
-    * [Example: Clone a Filter and Configure Columns](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#example-clone-a-result-and-configure-columns)
+    * [Example: Clone a Filter and Configure Columns](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#example-clone-a-filter-and-configure-columns)
 * [Manage Dashboard](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#manage-dashboard)
     * [Create Dashboard](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#create-dashboard)
     * [Choose Dashboard Layout](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#choose-dashboard-layout)
@@ -198,29 +198,28 @@ A JIRA filter is a saved set of search criteria, similar to a bookmark. Some fil
 
 #### Configure Filter Result Columns
 JIRA lets you change the columns of the table of search results for any search results displayed using the `List view` (as opposed to the `Detail View`). Once a filter is executed, all found issues are listed. 
-* Select the (_Change view_) menu from top right and select `List View` from the menu as following:
-
-* Click `Columns` at top right of the issue result list (under the ) to open the column configuration dialog, shown below.
-
-Column Configuration Dialog
-
+* Select the ![](https://github.com/hchen99/mpcv/blob/master/images/change_view_icon.jpg)(_Change view_) menu from top right and select `List View` from the menu as following:
+![](https://github.com/hchen99/mpcv/blob/master/images/list_detail_menu.jpg)
+* Click `Columns` at top right of the issue result list (under the ![](https://github.com/hchen99/mpcv/blob/master/images/change_view_icon.jpg)) to open the column configuration dialog.
 * All of the columns used in the current table of results are checked. Keep the columns checked if you still want them, uncheck the ones you don't want and add new ones as desired, and then click `Done` to finish or `Cancel` to discard. Remember to make sure that `Filter` tab is selected if you want to save the columns selection to the filter. 
+    * `My Defaults`, `Filter` options
 
-    * Sort and rearrange columns
-        * To sort issues, just click on a column header.
-        * To rearrange the column layout, press and hold the mouse button to enter "column drag mode."
-
-    * My Defaults, Filter
-    If the currently selected tab is `My Defaults`, this indicates that the columns you are seeing are from your default preference. `Filter` is an available option whenever the issue search results come from a saved filter and if it is greyed out, meaning the search results are not coming from a filter.
+    If the currently selected option is `My Defaults`, this indicates that the columns you are seeing are from your default preference. `Filter` is an available option whenever the issue search results come from a saved filter and if it is greyed out, meaning the search results are not coming from a filter.
+* Sort and rearrange columns from filter result page.
+    * To sort issues, just click on a column header.
+    * To rearrange the column layout, press and hold the mouse button to enter "column drag mode."
 
 ##### Example: Clone a Filter and Configure Columns
-This example shows how to create your own filter by copying one from a shared one and then configure the columns as you want.
-* Locate the shared `All Meeting Issues` filter. Click `Issues`->`Manage Filters`->`Search`-> then `Search` button by leaving all searching criteria as is, all filters that are shared with anyone cross the project are listed. 
-* Click `All Meeting Issues`.
-* Click change view icon on top right to change to `List View` if it is not in `List View`.
+This example shows how to create your own filter by copying a shared one and then configure the columns as needed.
+* Locate the shared `All Meeting Issues` filter. Click `Issues`->`Manage Filters`->`Search`-> then `Search` button by leaving all searching criteria as is, all filters that are shared with anyone cross the project are listed.
+* Click `All Meeting Issues` (notice that this filter is owned by _Test Account (templates)_ and is shared with _**Project** MPCV Project Management_.
+![](https://github.com/hchen99/mpcv/blob/master/images/all_meeting_issues.jpg)
+* Click change view icon ![](https://github.com/hchen99/mpcv/blob/master/images/change_view_icon.jpg) on top right to change to `List View` if it is not in `List View`.
 * Click `Columns` (notice that you can't update columns for a filter owned by another user) :
+![](https://github.com/hchen99/mpcv/blob/master/images/filter_columns_grey.jpg)
 * Click `Save As` and enter the filter name to save this shared filter as your own filter.
 * Click `Columns` again (notice that now all columns are configurable):
+![](https://github.com/hchen99/mpcv/blob/master/images/filter_columns.jpg)
 * Make sure `Filter` option is selected if you want to save the column selection to the filter. Check or uncheck columns to modify column selection.
 * Click `Done` to save. 
     Now, you just created one private filter by cloning from a shared filter and reconfigured the filter result display columns if applicable.
