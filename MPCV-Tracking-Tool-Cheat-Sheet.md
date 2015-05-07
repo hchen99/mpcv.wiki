@@ -199,7 +199,9 @@ A JIRA filter is a saved set of search criteria, similar to a bookmark. Some fil
 #### Configure Filter Result Columns
 JIRA lets you change the columns of the table of search results for any search results displayed using the `List view` (as opposed to the `Detail View`). Once a filter is executed, all found issues are listed. 
 * Select the ![](https://github.com/hchen99/mpcv/blob/master/images/change_view_icon.jpg)(_Change view_) menu from top right and select `List View` from the menu as following:
+
 ![](https://github.com/hchen99/mpcv/blob/master/images/list_detail_menu.jpg)
+
 * Click `Columns` at top right of the issue result list (under the ![](https://github.com/hchen99/mpcv/blob/master/images/change_view_icon.jpg)) to open the column configuration dialog.
 * All of the columns used in the current table of results are checked. Keep the columns checked if you still want them, uncheck the ones you don't want and add new ones as desired, and then click `Done` to finish or `Cancel` to discard. Remember to make sure that `Filter` is selected if you want to save the columns selection to the filter. 
     * `My Defaults`, `Filter` options
