@@ -197,14 +197,14 @@ A JIRA filter is a saved set of search criteria, similar to a bookmark. Some fil
 
 ##### Create Monthly Status Filter
 This example shows how to create a personal filter for your monthly status report.
-* Click `Issues`-> `Search for issues`
+* Click `Issues`-> `Search for issues`.
 * Enter text `project = "MPCV Project Management" AND assignee = currentUser()` in the search box on the top. If there is text there already, you can click `New filter` on the top left. If you don't see the search box on the top, click `Advanced` link next to the search button.
 * Click the search button to make the search criteria to be the current one.
 * Click `Save As` on the top and enter the filter name `Monthly Status`.
 * Click `Columns` on the top right.
-* Select `Filter` option so that selected columns can be saved with current filter.
-* Select or deselect columns. Select Assignee, Issue Type, Summary, Executive Summary, and This Month Comments if they are not selected and deselect others.
-* Click `Done` to save. Sometimes, you might see the issue list is not reflecting the change you just made immediately as there is delay sometimes for the system to make the change. You can either just reload the current page or go to a different filter and then come back to it. After the page is refreshed, you should see the issue list with the selected columns based on the searching criteria. 
+* Select `Filter` option so that selected columns can be saved with the current filter.
+* Select or deselect columns. Select **Assignee**, **Issue Type**, **Summary**, **Executive Summary**, and **This Month Comments** if they are not selected and deselect others.
+* Click `Done` to save. Sometimes, you might see the issue list not reflecting the change you just made immediately. You can either just reload the current page or go to a different filter and then come back to it. After the page is refreshed, you should see the issue list with the selected columns based on the searching criteria and you just created your personal **Monthly Status** filter.
 
 
 [Top](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#table-of-contents)
