@@ -292,6 +292,16 @@ To choose a different layout for your dashboard page (e.g. three columns instead
     * Click the `Save` button. Now you should see something like the following on your dashboard:
 ![](https://github.com/hchen99/mpcv/blob/master/images/assigned_to_me_on_dashboard.jpg)
 
+###### Example: Add Monthly Status Gadget
+This example shows how to add the Monthly Status filter created in the earlier example as one of your gadgets in your **My Reports** dashboard. If you don't have **My Reports** dashboard, you can create one by following [Create Dashboard](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#create-dashboard). Or you can add **Monthly Status** to any other of your dashboards.
+* Click `Dashboards`-> `My Reports`.
+* Click `Add Gadget` on top right.
+* The Gadget Directory will appear. Locate the **Filter Results** gadget and click the `Add it Now` button.
+* At this point, **No Filter selected** is shown next to the `Saved Filter` row of this gadget. You can either enter _Monthly Status_ in the `Quick Find` box and select **Monthly Status** from the list or click `Advanced Search` under the `Quick Find` box and select **Monthly Status**. Now, you should see **Monthly Status** is displayed on the top of this gadget.
+* Add **Assignee**, **Executive Summary**, and **This Month Comments** fields in addition to the pre-selected fields **Issue Type**, **Key**, and **Summary**.
+* Clic `Save` to save this gadget.
+
+
 ##### Move Gadget
 To move the gadget to a different position on the dashboard, simply drag-and-drop. 
 
