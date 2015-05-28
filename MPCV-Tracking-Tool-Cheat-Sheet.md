@@ -198,7 +198,7 @@ A JIRA filter is a saved set of search criteria, similar to a bookmark. Some fil
 ##### Create Monthly Status Filter
 This example shows how to create a personal filter for your monthly status report.
 * Click `Issues`-> `Search for issues`.
-* Enter text `project = "MPCV Project Management" AND assignee = currentUser()` in the search box on the top. If there is text there already, you can click `New filter` on the top left. If you don't see the search box on the top, click `Advanced` link next to the search button.
+* Enter text `project = "MPCV Project Management" AND assignee = currentUser() AND updated >= -4w` in the search box on the top. If there is text there already, you can click `New filter` on the top left. If you don't see the search box on the top, click `Advanced` link next to the search button.
 * Click the search button to make the search criteria to be the current one.
 * Click `Save As` on the top and enter the filter name `Monthly Status`.
 * Click `Columns` on the top right.
