@@ -11,6 +11,7 @@
     * [Advanced Search](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#advanced-search)
 * [Locate Shared Filters](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#locate-shared-filters)
 * [Create Personal Filters](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#create-personal-filters)
+    * [Example: Create Monthly Status Filter](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#create-monthly-status-filter)
 * [Configure Filter Result Columns](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#configure-filter-result-columns)
     * [Example: Clone a Filter and Configure Columns](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#example-clone-a-filter-and-configure-columns)
 * [Manage Dashboard](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#manage-dashboard)
@@ -18,6 +19,7 @@
     * [Choose Dashboard Layout](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#choose-dashboard-layout)
     * [Add Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#add-gadget)
         * [Example: Add Assigned to Me Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#example-add-assigned-to-me-gadget)
+        * [Example: Add Monthly Status Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#add-monthly-status-gadget)
     * [Move Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#move-gadget)
     * [Remove Gadget](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#remove-gadget)
 * [Explanation on some fields](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#explanation-on-some-fields)
@@ -192,6 +194,18 @@ A JIRA filter is a saved set of search criteria, similar to a bookmark. Some fil
         * Click the search glass icon button or hit enter from any search text box to run the search.
     * Click the `Save as` link above the search results. The `Save Filter` dialog is displayed.
     * Enter a name for the new filter and click `Submit` to save or `Cancel` to discard.
+
+##### Create Monthly Status Filter
+This example shows how to create a personal filter for your monthly status report.
+* Click `Issues`-> `Search for issues`
+* Enter text `project = "MPCV Project Management" AND assignee = currentUser()` in the search box on the top. If there is text there already, you can click `New filter` on the top left. If you don't see the search box on the top, click `Advanced` link next to the search button.
+* Click the search button to make the search criteria to be the current one.
+* Click `Save As` on the top and enter the filter name `Monthly Status`.
+* Click `Columns` on the top right.
+* Select `Filter` option so that selected columns can be saved with current filter.
+* Select or deselect columns. Select Assignee, Issue Type, Summary, Executive Summary, and This Month Comments if they are not selected and deselect others.
+* Click `Done` to save. Sometimes, you might see the issue list is not reflecting the change you just made immediately as there is delay sometimes for the system to make the change. You can either just reload the current page or go to a different filter and then come back to it. After the page is refreshed, you should see the issue list with the selected columns based on the searching criteria. 
+
 
 [Top](https://github.com/hchen99/mpcv/wiki/MPCV-Tracking-Tool-Cheat-Sheet#table-of-contents)
 ***
