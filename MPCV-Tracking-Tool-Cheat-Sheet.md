@@ -297,9 +297,10 @@ This example shows how to add the Monthly Status filter created in the earlier e
 * Click `Dashboards`-> `My Reports`.
 * Click `Add Gadget` on top right.
 * The Gadget Directory will appear. Locate the **Filter Results** gadget and click the `Add it Now` button.
-* At this point, **No Filter selected** is shown next to the `Saved Filter` row of this gadget. You can either enter _Monthly Status_ in the `Quick Find` box and select **Monthly Status** from the list or click `Advanced Search` under the `Quick Find` box and select **Monthly Status**. Now, you should see **Monthly Status** is displayed on the top of this gadget.
+* Click the `Close` to return to your Dashboard.
+* At this point, **No Filter selected** is shown next to the `Saved Filter` on top this gadget. You can either enter _Monthly Status_ in the `Quick Find` box and select **Monthly Status** from the list or click `Advanced Search` under the `Quick Find` box and select **Monthly Status**. Now, you should see **Monthly Status** is displayed on the top of this gadget.
 * Add **Assignee**, **Executive Summary**, and **This Month Comments** fields in addition to the pre-selected fields **Issue Type**, **Key**, and **Summary**.
-* Clic `Save` to save this gadget.
+* Click `Save` to save this gadget.
 
 
 ##### Move Gadget
